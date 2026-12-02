@@ -1,0 +1,31 @@
+dept_id,dept_name,location
+101,Computer Science,Mumbai
+102,Information Technology,Pune
+103,Mechanical Engineering,Nashik
+104,Civil Engineering,Thane
+105,Electronics,Kalyan
+106,Electrical Engineering,Nagpur
+107,Artificial Intelligence,Mumbai
+108,Data Science,Pune
+109,Cyber Security,Navi Mumbai
+110,Business Administration,Aurangabad
+111,Chemical Engineering,Kolhapur
+112,Biotechnology,Mumbai
+113,Aerospace Engineering,Pune
+114,Automobile Engineering,Nashik
+115,Information Systems,Thane
+116,Mathematics,Nagpur
+117,Physics,Mumbai
+118,Chemistry,Pune
+119,Environmental Engineering,Navi Mumbai
+120,Robotics and Automation,Aurangabad
+121,Mechatronics,Kolhapur
+122,Statistics,Thane
+123,Commerce,Mumbai
+124,Economics,Pune
+125,Human Resources,Nagpur
+126,Finance,Nashik
+127,Marketing,Kalyan
+128,Pharmacy,Mumbai
+129,Architecture,Pune
+130,Design,Thane

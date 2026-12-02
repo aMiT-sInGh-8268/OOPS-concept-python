@@ -11,7 +11,6 @@ class Student:
         print("Marks:", self.marks)
         print()
 
-
 class StudentManagementSystem:
     def __init__(self):
         self.studentlist = []
