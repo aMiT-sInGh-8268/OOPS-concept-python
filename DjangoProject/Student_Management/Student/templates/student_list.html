@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management</title>
+</head>
+<body>
+    <h1>Student Management System</h1>
+
+    <a href="/Student/add/">Add Student</a>
+
+    {% for student in object_list %}
+        <p>{{ student }}</p>
+    {% empty %}
+        <p>No students found.</p>
+    {% endfor %}
+</body>
+</html>
