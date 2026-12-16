@@ -1,0 +1,17 @@
+{% extends 'books/base.html' %}
+
+{% block content %}
+
+<h1>📖 Book Details</h1>
+<p>Enter your book information below.</p>
+
+<form method="POST">
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit">Save Book</button>
+    <a href="{% url 'book_list' %}" class="btn delete">Cancel</a>
+</form>
+
+{% endblock %}

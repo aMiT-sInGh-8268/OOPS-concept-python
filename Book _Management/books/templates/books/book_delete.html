@@ -1,0 +1,19 @@
+{% extends 'books/base.html' %}
+
+{% block content %}
+
+<h1>Delete Book</h1>
+
+<p>Are you sure you want to delete
+   <b>{{ book.name }}</b>?
+</p>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <button type="submit" class="delete">Yes, Delete</button>
+
+    <a href="{% url 'book_list' %}" class="btn">Cancel</a>
+</form>
+
+{% endblock %}

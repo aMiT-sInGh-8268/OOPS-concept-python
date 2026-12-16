@@ -1,0 +1,104 @@
+
+{% extends 'employees/base.html' %}
+
+{% block content %}
+
+<style>
+    .form-container {
+        max-width: 600px;
+        margin: 30px auto;
+        padding: 30px;
+        background: #ffffff;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+    }
+
+    .form-container h3 {
+        text-align: center;
+        color: #1d3557;
+        font-weight: bold;
+        margin-bottom: 25px;
+    }
+
+    .form-container p {
+        margin-bottom: 18px;
+    }
+
+    .form-container label {
+        display: block;
+        font-weight: 600;
+        color: #343a40;
+        margin-bottom: 7px;
+    }
+
+    .form-container input,
+    .form-container select,
+    .form-container textarea {
+        width: 100%;
+        padding: 11px;
+        border: 1px solid #ced4da;
+        border-radius: 8px;
+        outline: none;
+        transition: 0.3s;
+    }
+
+    .form-container input:focus,
+    .form-container select:focus,
+    .form-container textarea:focus {
+        border-color: #457b9d;
+        box-shadow: 0 0 5px rgba(69, 123, 157, 0.3);
+    }
+
+    .btn-save {
+        background: #198754;
+        color: white;
+        padding: 10px 30px;
+        border: none;
+        border-radius: 8px;
+        transition: 0.3s;
+    }
+
+    .btn-save:hover {
+        background: #146c43;
+    }
+
+    .btn-cancel {
+        background: #6c757d;
+        color: white;
+        padding: 10px 30px;
+        border-radius: 8px;
+        text-decoration: none;
+        margin-left: 8px;
+        transition: 0.3s;
+    }
+
+    .btn-cancel:hover {
+        background: #565e64;
+        color: white;
+    }
+</style>
+
+<div class="form-container">
+
+    <h3>Employee Details</h3>
+
+    <form method="post">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <div class="text-center mt-4">
+            <button type="submit" class="btn btn-save">
+                Save Employee
+            </button>
+
+            <a href="{% url 'employee_list' %}" class="btn btn-cancel">
+                Cancel
+            </a>
+        </div>
+
+    </form>
+
+</div>
+
+{% endblock %}
