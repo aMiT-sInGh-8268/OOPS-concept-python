@@ -1,0 +1,51 @@
+{% extends 'gym/base.html' %}
+
+{% block content %}
+
+<h2>Gym Members</h2>
+
+<a href="{% url 'member_add' %}" class="btn btn-primary mb-3">
+    Add Member
+</a>
+
+<p>Total Members: {{ members.count }}</p>
+
+<table class="table table-bordered table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>City</th>
+            <th>Membership Type</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for member in members %}
+        <tr>
+            <td>{{ member.id }}</td>
+            <td>{{ member.name }}</td>
+            <td>{{ member.age }}</td>
+            <td>{{ member.city }}</td>
+            <td>{{ member.membership_type }}</td>
+            <td>
+                <a href="{% url 'member_edit' member.id %}"
+                   class="btn btn-success btn-sm">Edit</a>
+
+                <a href="{% url 'member_delete' member.id %}"
+                   class="btn btn-danger btn-sm">Delete</a>
+            </td>
+        </tr>
+        {% empty %}
+        <tr>
+            <td colspan="6" class="text-center">
+                No members found.
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+{% endblock %}
