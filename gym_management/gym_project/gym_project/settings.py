@@ -62,7 +62,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'gym_db',
         'USER': 'root',
-        'PASSWORD': 'your_mysql_password',
+        'PASSWORD': 'Amit@123',
         'HOST': 'localhost',
         'PORT': '3306',
     }
