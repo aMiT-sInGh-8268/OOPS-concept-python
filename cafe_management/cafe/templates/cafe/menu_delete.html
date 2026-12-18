@@ -1,0 +1,40 @@
+{% extends 'cafe/base.html' %}
+
+{% block content %}
+
+<div class="card shadow p-4 mx-auto"
+     style="max-width: 500px;">
+
+    <h2>Delete Menu Item</h2>
+
+    <p>
+
+        Are you sure you want to delete
+
+        <strong>{{ item.name }}</strong>?
+
+    </p>
+
+    <form method="POST">
+
+        {% csrf_token %}
+
+        <button type="submit"
+                class="btn btn-danger">
+
+            Confirm Delete
+
+        </button>
+
+        <a href="{% url 'menu_list' %}"
+           class="btn btn-secondary">
+
+            Cancel
+
+        </a>
+
+    </form>
+
+</div>
+
+{% endblock %}
